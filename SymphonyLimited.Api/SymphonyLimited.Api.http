@@ -1,0 +1,6 @@
+@SymphonyLimited.Api_HostAddress = http://localhost:5092
+
+GET {{SymphonyLimited.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
